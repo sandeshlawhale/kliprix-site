@@ -64,6 +64,8 @@ export const metadata: Metadata = {
     apple: "/apple-touch-icon.png",
   },
   robots: { index: true, follow: true },
+  // Google Search Console ownership check. Keep it: removing it un-verifies the site.
+  verification: { google: "kX7l5L1xPDTmTAgIyGNLK-bHMrFI_mvvbz3hVB9Xs2c" },
 };
 
 export const viewport: Viewport = { themeColor: "#08080b", colorScheme: "dark" };
